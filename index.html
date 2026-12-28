@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ciiindion website redesign</title>
+<title>CIIINDION | Critical Information Infrastructure Security</title>
 <meta name="claude:search" content="A dark single-page company website for an Indian cybersecurity company that protects critical information infrastructure. The hero is a full-screen field of orange and olive dots that flows like a landscape and reshapes into the company shield emblem and a human head. Sections cover the defender and adversary, products and projects, a flagship AI platform, sectors, a Sanskrit guiding philosophy that fills in as you scroll, leadership, partners, ecosystem, offices and a contact form.">
 <meta name="description" content="Ciiindion is an Indian deep-tech cybersecurity company keeping Critical Information Infrastructure available and secure, 24×7×365. Makers of HAIDS™, an AI-powered platform for adaptive cyber defence.">
 <meta name="theme-color" content="#000000">
@@ -483,7 +483,7 @@ html{scrollbar-color:#3a3a36 #000}
 .ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
 .ab .txt p{color:#c9c5bb;font-size:17px;margin-top:20px;max-width:56ch}
 .ab .txt p:first-of-type{font:500 clamp(17px,1.4vw,19px)/1.45 var(--hd);letter-spacing:-.02em;color:var(--ink);margin-top:0}
-.offmap{position:relative;aspect-ratio:4/5;max-width:440px;width:100%;margin-inline:auto}
+.offmap{position:relative;aspect-ratio:612/696;max-width:440px;width:100%;margin-inline:auto}
 .offmap canvas{position:absolute;inset:0;width:100%;height:100%}
 .cv{margin-top:34px;padding:24px 0 26px;border-top:4px solid var(--ol);border-bottom:4px solid var(--or);display:flex;flex-direction:column;gap:8px}
 .cv span{font-size:14.5px;color:var(--ac)}
@@ -493,7 +493,7 @@ html{scrollbar-color:#3a3a36 #000}
 .offs li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font:500 20px var(--hd);letter-spacing:-.02em}
 .offs small{font:400 14.5px var(--bd);color:var(--mute);letter-spacing:0}
 .offs li:first-child small{color:var(--or)}
-@media(max-width:860px){.ab{grid-template-columns:1fr}.offmap{max-width:300px;aspect-ratio:1/1}}
+@media(max-width:860px){.ab{grid-template-columns:1fr}.offmap{max-width:360px}}
 </style>
 <section class="band about" id="about" aria-labelledby="ab-h">
   <div class="wrap">
@@ -506,7 +506,7 @@ html{scrollbar-color:#3a3a36 #000}
         <div class="cv"><span>Core value</span><strong>Build to learn, <em>learn to build.</em></strong></div>
         <ul class="offs"><li>Delhi NCR <small>Headquarters</small></li><li>Bangalore <small>Office</small></li><li>Chennai <small>Office</small></li></ul>
       </div>
-      <div class="offmap" aria-label="Office locations plotted by latitude and longitude: Delhi NCR, Bangalore and Chennai"><canvas id="offc"></canvas></div>
+      <div class="offmap" role="img" aria-label="Map of India showing our offices in Delhi NCR, Bangalore and Chennai"><canvas id="offc"></canvas></div>
     </div>
   </div>
 </section>
@@ -535,13 +535,9 @@ input[aria-invalid=true],textarea[aria-invalid=true]{border-bottom-color:#ff9a62
 .info dd{margin:4px 0 0;font:500 clamp(18px,1.7vw,22px) var(--hd);letter-spacing:-.015em}
 .info dd.ad{font:400 16px/1.55 var(--bd);color:#cfcbc2;letter-spacing:0}
 .info dd a{text-decoration:none}.info dd a:hover{color:var(--or)}
-.loc{position:relative;height:150px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.loc canvas{position:absolute;inset:0;width:100%;height:100%}
-.loc span{position:absolute;left:0;bottom:10px;font-size:13.5px;color:#cfcbc2}
-a.loc{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:background .3s}
-a.loc:hover{background:rgba(243,112,34,.06)}
-.loc em{position:absolute;right:0;bottom:10px;font:500 13px var(--bd);font-style:normal;color:var(--or);display:inline-flex;align-items:center;gap:6px;opacity:.75;transition:opacity .3s}
-a.loc:hover em{opacity:1}
+.hmap{display:block;position:relative;height:170px;border:1px solid var(--line);border-radius:6px;background:#070706;overflow:hidden;transition:border-color .25s}
+.hmap:hover{border-color:rgba(243,112,34,.55)}
+.hmap canvas{position:absolute;inset:0;width:100%;height:100%}
 @media(max-width:860px){.ct{grid-template-columns:1fr}form{padding-right:0}.info{border-left:0;border-top:1px solid var(--line);padding-left:0;margin-top:40px}}
 @media(max-width:520px){form{grid-template-columns:1fr}}
 </style>
@@ -567,8 +563,8 @@ a.loc:hover em{opacity:1}
           <div><dt>Phone</dt><dd><a href="tel:+919845292656">+91 98452 92656</a></dd></div>
           <div><dt>Address</dt><dd class="ad">Ciiindion Private Limited, F-19, Satya The Hive, Dwarka Expressway, Sector 102, Gurugram, Haryana 122505, India</dd></div>
         </dl>
-        <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Satya%20The%20Hive%2C%20Sector%20102%2C%20Dwarka%20Expressway%2C%20Gurugram" target="_blank" rel="noopener" aria-label="Open Satya The Hive, Sector 102, Gurugram in Google Maps"><canvas id="locc"></canvas><span>Satya The Hive · Sector 102, Gurugram</span><em>Open in Google Maps <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12 12 4M6 4h6v6"/></svg></em></a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Satya%20The%20Hive%2C%20Sector%20102%2C%20Dwarka%20Expressway%2C%20Gurugram" target="_blank" rel="noopener" style="align-self:flex-start">Get directions (Google Maps) <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+        <a class="hmap" href="https://www.google.com/maps/search/?api=1&amp;query=Satya%20The%20Hive%2C%20Sector%20102%2C%20Dwarka%20Expressway%2C%20Gurugram" target="_blank" rel="noopener" aria-label="Dot map of our office at Satya The Hive, Sector 102, Gurugram, beside Gurugram Road. Opens Google Maps."><canvas id="hivec"></canvas></a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Satya%20The%20Hive%2C%20Sector%20102%2C%20Dwarka%20Expressway%2C%20Gurugram" target="_blank" rel="noopener" style="align-self:flex-start">Get directions (Google Maps) <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
       </div>
     </div>
   </div>
@@ -665,7 +661,7 @@ addEventListener('resize',onScroll); onScroll();
 
 /* ---------- contact form ---------- */
 document.querySelectorAll('a[data-msg]').forEach(l=>l.addEventListener('click',()=>{const m=$('#f-msg');if(!m.value.trim())m.value=l.dataset.msg;setTimeout(()=>$('#f-name').focus({preventScroll:true}),700);}));
-/* Google Apps Script web app that saves enquiries to the Google Sheet and emails contact@ciiindion.com.
+/* Google Apps Script web app that receives enquiries.
    Paste the deployed web app URL (ends in /exec) between the quotes. */
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzXW5dTTRzaqSBH6btj6enbh7rBxXp4aX7IEn3Y7kgervt9O070v6dt8tdfIweJrK65kQ/exec';
 {
@@ -696,7 +692,7 @@ form.addEventListener('submit',async e=>{
     clearTimeout(to); if(!r.ok)throw new Error('HTTP '+r.status);
     const j=await r.json();
     if(j.status==='success'){form.reset();Object.keys(rules).forEach(k=>{E[k].textContent='';F[k].removeAttribute('aria-invalid');});
-      out.className='ok';out.textContent='Thank you. Your message has reached our team, and a confirmation is on its way to your inbox.';}
+      out.className='ok';out.textContent='Thank you. Your message has reached our team. We will get back to you soon.';}
     else fail(SERVER[j.message]||'Something went wrong. Please try again, or email us at contact@ciiindion.com.');
   }catch(err){fail('We couldn’t send your message just now. Please try again, or email us at contact@ciiindion.com.');}
   finally{send.disabled=false;send.innerHTML=label;}
@@ -704,25 +700,99 @@ form.addEventListener('submit',async e=>{
 }
 
 /* ---------- small dot panels (offices, contact) ---------- */
-function dotPanel(cv, marks, step){
+/* India outline as a dot grid (one hex number per row, one bit per dot).
+   Derived from @svg-maps/india, based on MapSVG, CC BY 4.0. */
+const INDIA='3c00000000000,fe00000000000,ff00000000000,7f8e000000000,3fff000000000,3ffe000000000,7ffe000000000,7ffc000000000,7ff8000000000,3ff8000000000,3ffc000000000,ffc000000000,7f0000000000,ff8000000000,ff8000000000,1ffe000000000,1fff000000000,3fff800000000,7fff000000000,7fff000000008,fffe00000007c,1ffff8000001fc,3ffffc000003ff,3ffffff800c0ffe,7fffffff80c0ff8,7fffffffc0e1ff0,3ffffffffffffe0,3fffffffff0ffe0,1fffffffff8ffc0,fffffffff807c0,fffffffff007c0,bfffffffff80f80,1ffffffffff81e00,1ffffffffffc1600,ffffffffffc0600,3fffffffffc0600,ffffffffffc0000,7ffffffffe00000,3cfffffffc00000,10fffffffc00000,fffffff800000,fffffff000000,ffffffc000000,ffffff8000000,ffffff0000000,fffffe0000000,7ffffc0000000,fffff00000000,7ffff00000000,7fffc00000000,7fff800000000,3ffe000000000,3ffe000000000,1fff000000000,fff000000000,fff000000200,fff000000200,fff000000600,7fe000000600,3fe000000400,3fe000000000,1fe000000400,1fc000000000,1f8000000000,1f8000000000,e0000000000,60000000000,100,0,180'.split(',').map(h=>BigInt('0x'+h));
+const COLS_IN=62;
+const merc=l=>Math.log(Math.tan(Math.PI/4+l*Math.PI/360));
+const P=(lat,lon)=>({x:(lon-68.15)/29.25,y:(merc(37.08)-merc(lat))/(merc(37.08)-merc(6.75))});
+function officeMap(cv, marks){
   const draw=()=>{
     const dpr=Math.min(devicePixelRatio||1,2), w=cv.clientWidth, h=cv.clientHeight; if(!w||!h)return;
     cv.width=w*dpr; cv.height=h*dpr; const g=cv.getContext('2d'); g.setTransform(dpr,0,0,dpr,0,0);
-    g.fillStyle='rgba(138,154,76,.22)';
-    for(let y=step/2;y<h;y+=step)for(let x=step/2;x<w;x+=step){g.beginPath();g.arc(x,y,1.1,0,7);g.fill();}
-    marks.forEach(m=>{const x=m.x*w,y=m.y*h, c=m.main?'#F37022':'#8a9a4c';
-      g.strokeStyle=c;g.lineWidth=1.6;g.beginPath();g.arc(x,y,m.main?10:7,0,7);g.stroke();
-      g.fillStyle=c;g.beginPath();g.arc(x,y,3,0,7);g.fill();
-      if(m.t){const dx=m.al==='right'?-16:16;g.textAlign=m.al||'left';g.fillStyle='#ece8e0';g.font='500 13.5px Plex,sans-serif';g.fillText(m.t,x+dx,y+4);
-        g.fillStyle='#9a978d';g.font='12.5px Plex,sans-serif';g.fillText(m.s,x+dx,y+21);}
-      g.fillStyle='rgba(138,154,76,.22)';
-    });
+    const sx=w/COLS_IN, sy=h/INDIA.length;
+    const tags=marks.map(m=>{const x=m.x*w,y=m.y*h,L=m.al==='right';
+      g.font='600 15px Plex,sans-serif';let tw=g.measureText(m.t).width; g.font='12.5px Plex,sans-serif';tw=Math.max(tw,g.measureText(m.s).width);
+      return {m,x,y,L,bx:L?x-20-tw:x+14,bw:tw+6};});
+    g.fillStyle='rgba(150,168,84,.55)';
+    INDIA.forEach((row,r)=>{for(let c=0;c<COLS_IN;c++){
+      if(!((row>>BigInt(COLS_IN-1-c))&1n))continue;
+      const x=(c+.5)*sx,y=(r+.5)*sy;
+      if(tags.some(t=>(x>t.bx-4&&x<t.bx+t.bw+4&&y>t.y-15&&y<t.y+27)||Math.hypot(x-t.x,y-t.y)<14))continue;
+      g.beginPath();g.arc(x,y,sx*.3,0,7);g.fill();}});
+    tags.forEach(({m,x,y,L})=>{const c=m.main?'#F37022':'#8DB4E2';
+      g.strokeStyle=c;g.lineWidth=1.8;g.beginPath();g.arc(x,y,m.main?10:8,0,7);g.stroke();
+      g.fillStyle=c;g.beginPath();g.arc(x,y,3.6,0,7);g.fill();
+      g.textAlign=L?'right':'left';const tx=x+(L?-17:17);
+      g.fillStyle='#ece8e0';g.font='600 15px Plex,sans-serif';g.fillText(m.t,tx,y+4);
+      g.fillStyle='#b5b1a6';g.font='12.5px Plex,sans-serif';g.fillText(m.s,tx,y+21);});
   };
-  const ro=new ResizeObserver(draw); ro.observe(cv); document.fonts&&document.fonts.ready.then(draw);
+  new ResizeObserver(draw).observe(cv); document.fonts&&document.fonts.ready.then(draw);
 }
-const P=(lat,lon)=>({x:(lon-68)/22,y:(34-lat)/26});
-dotPanel($('#offc'),[{...P(28.46,77.03),main:1,t:'Delhi NCR',s:'Headquarters, Gurugram'},{...P(12.97,77.59),t:'Bangalore',s:'Office',al:'right'},{...P(13.08,80.27),t:'Chennai',s:'Office'}],14);
-dotPanel($('#locc'),[{x:.55,y:.42,main:1}],12);
+officeMap($('#offc'),[{...P(28.46,77.03),main:1,t:'Delhi NCR',s:'Headquarters'},{...P(12.97,77.59),t:'Bangalore',s:'Office',al:'right'},{...P(13.08,80.27),t:'Chennai',s:'Office'}]);
+
+/* Office locality as a dot map: simplified road layout around Satya The Hive, not to scale */
+function hiveMap(cv){
+  const HX=357, HY=242;
+  const ROADS=[
+    {p:[[-60,-80],[390,177],[760,388]],w:12,k:2},
+    {p:[[195,294],[760,306]],w:8,k:1},{p:[[-60,60],[60,165],[195,294],[60,385],[-60,460]],w:6,k:1},
+    {p:[[330,-60],[318,60],[285,215],[250,370],[205,560]],w:6,k:3},
+    {p:[[434,202],[434,298]],w:4,k:0},{p:[[470,220],[492,110],[492,36],[616,36],[616,170],[560,190],[492,110]],w:4,k:0},
+    {p:[[502,300],[502,560]],w:4,k:0},{p:[[502,400],[760,400]],w:4,k:0},{p:[[620,340],[620,560]],w:4,k:0},
+    {p:[[360,560],[390,430],[502,425]],w:4,k:0},{p:[[-60,250],[195,294]],w:4,k:0}];
+  const COL=['150,168,84','170,186,104','236,232,224','141,180,226'], AMP=[.38,.6,.85,.62];
+  const seg=(x,y,a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],t=clamp(((x-a[0])*dx+(y-a[1])*dy)/(dx*dx+dy*dy),0,1);return Math.hypot(x-a[0]-t*dx,y-a[1]-t*dy);};
+  const along=(p,u)=>{let L=[],T=0;for(let i=1;i<p.length;i++){const l=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);L.push(l);T+=l;}
+    let d=u*T,i=0;while(i<L.length-1&&d>L[i])d-=L[i++];const t=d/L[i];return [p[i][0]+(p[i+1][0]-p[i][0])*t,p[i][1]+(p[i+1][1]-p[i][1])*t];};
+  const g=cv.getContext('2d'), base=document.createElement('canvas'), b=base.getContext('2d');
+  let w=0,h=0,s=1,ox=0,oy=0,rx=0,ry=0,raf=0,vis=false;
+  const X=x=>ox+x*s, Y=y=>oy+y*s;
+  const build=()=>{
+    const d=Math.min(devicePixelRatio||1,2); w=cv.clientWidth;h=cv.clientHeight; if(!w||!h)return;
+    cv.width=base.width=w*d; cv.height=base.height=h*d; g.setTransform(d,0,0,d,0,0); b.setTransform(d,0,0,d,0,0); b.clearRect(0,0,w,h);
+    s=Math.max(.64,w/520); const px=w*.46, py=h*.42; ox=px-HX*s; oy=py-HY*s;
+    b.font='600 17px Plex,sans-serif'; const tw=Math.max(b.measureText('Satya The Hive').width,132), ly=py+88;
+    const st=6.5;
+    for(let y=st/2;y<h;y+=st)for(let x=st/2;x<w;x+=st){
+      if(Math.hypot(x-px,y-py)<30)continue;
+      if(Math.abs(x-px)<tw/2+10&&y>ly-20&&y<ly+30)continue;
+      const ux=(x-ox)/s, uy=(y-oy)/s; let v=0,k=0;
+      for(const r of ROADS){let m=1e9;for(let i=1;i<r.p.length;i++)m=Math.min(m,seg(ux,uy,r.p[i-1],r.p[i]));
+        const e=Math.exp(-((m/r.w)**2))*AMP[r.k]; if(e>v){v=e;k=r.k;}}
+      const f=clamp(Math.min(x,w-x)/40,.15,1)*clamp(Math.min(y,h-y)/40,.15,1);
+      b.fillStyle=v>.07?`rgba(${COL[k]},${(.16+v*.84)*f})`:`rgba(138,154,76,${.2*f})`;
+      b.beginPath();b.arc(x,y,.8+v*1.75,0,7);b.fill();}
+    /* leader, honeycomb marker, labels */
+    b.fillStyle='rgba(243,112,34,.75)';for(let y=py+34;y<ly-22;y+=6){b.beginPath();b.arc(px,y,1.2,0,7);b.fill();}
+    for(let q=-2;q<=2;q++)for(let r=-2;r<=2;r++){if(Math.abs(q+r)>2)continue;const e=Math.max(Math.abs(q),Math.abs(r),Math.abs(q+r));
+      b.fillStyle=e===0?'#fff':e===1?'#ffb27d':'#F37022';b.beginPath();b.arc(px+(q+r/2)*8.4,py+r*7.3,e===0?3.4:2.9,0,7);b.fill();}
+    b.textAlign='center';b.fillStyle='#ece8e0';b.font='600 17px Plex,sans-serif';b.fillText('Satya The Hive',px,ly);
+    b.fillStyle='#b5b1a6';b.font='13px Plex,sans-serif';b.fillText('F-19, Sector 102',px,ly+20);
+    const lu=Math.min(548,(w-56-ox)/s); rx=X(lu); ry=Y(177+(lu-390)*.571); b.save();b.translate(rx,ry);b.rotate(Math.atan2(185,324));b.font='500 12px Plex,sans-serif';
+    const rw=b.measureText('Gurugram Rd').width;b.globalCompositeOperation='destination-out';b.fillStyle='#000';b.fillRect(-rw/2-6,-9,rw+12,18);
+    b.globalCompositeOperation='source-over';b.fillStyle='#ece8e0';b.fillText('Gurugram Rd',0,4);b.restore();
+    paint(0);
+  };
+  const paint=t=>{
+    g.clearRect(0,0,w,h);g.drawImage(base,0,0,w,h);
+    const px=X(HX),py=Y(HY); g.strokeStyle='#F37022';g.lineWidth=1.4;
+    if(RM){g.globalAlpha=.6;g.beginPath();g.arc(px,py,27,0,7);g.stroke();g.globalAlpha=1;return;}
+    for(let i=0;i<2;i++){const u=(t*.35+i*.5)%1;g.globalAlpha=(1-u)*.8;g.beginPath();g.arc(px,py,23+u*30,0,7);g.stroke();}
+    [[0,.05,0,'255,178,125',-4],[0,.05,.5,'255,178,125',-4],[0,-.045,.25,'255,255,255',4],[0,-.045,.75,'255,255,255',4],[1,.07,.1,'255,178,125',0],[1,-.06,.6,'255,255,255',0]].forEach(([r,v,o,c,n])=>{
+      for(let j=0;j<7;j++){const u=(((t*v+o-Math.sign(v)*j*.007)%1)+1)%1,p=along(ROADS[r].p,u),x=X(p[0])-n*.5,y=Y(p[1])+n*.87;
+        if(Math.abs(x-rx)<48&&Math.abs(y-ry)<34)continue;
+        g.globalAlpha=(1-j/7)*clamp(Math.min(x,w-x,y,h-y)/40,0,1);g.fillStyle=`rgb(${c})`;g.beginPath();g.arc(x,y,2.5-j*.2,0,7);g.fill();}});
+    g.globalAlpha=1;
+  };
+  const loop=ts=>{paint(ts/1000);raf=requestAnimationFrame(loop);};
+  const run=()=>{cancelAnimationFrame(raf);raf=0;if(vis&&!RM&&!document.hidden&&w)raf=requestAnimationFrame(loop);};
+  new ResizeObserver(()=>{build();run();}).observe(cv);
+  new IntersectionObserver(([e])=>{vis=e.isIntersecting;run();}).observe(cv);
+  document.addEventListener('visibilitychange',run);
+  document.fonts&&document.fonts.ready.then(()=>{build();run();});
+}
+hiveMap($('#hivec'));
 
 /* ---------- shared sprites ---------- */
 function sprite(hi,mid,lo){const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');
