@@ -31,16 +31,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Inject Script URL
-        env:
-          SCRIPT_URL: ${{ secrets.SCRIPT_URL }}
-        run: |
-          case "$SCRIPT_URL" in
-            https://script.google.com/macros/s/*/exec) ;;
-            *) echo "::error::SCRIPT_URL secret is missing or invalid"; exit 1 ;;
-          esac
-          grep -q "__SCRIPT_URL__" index.html || { echo "::error::Placeholder not found in index.html"; exit 1; }
-          sed -i "s|__SCRIPT_URL__|${SCRIPT_URL}|g" index.html
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
