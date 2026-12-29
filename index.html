@@ -663,7 +663,7 @@ addEventListener('resize',onScroll); onScroll();
 document.querySelectorAll('a[data-msg]').forEach(l=>l.addEventListener('click',()=>{const m=$('#f-msg');if(!m.value.trim())m.value=l.dataset.msg;setTimeout(()=>$('#f-name').focus({preventScroll:true}),700);}));
 /* Google Apps Script web app that receives enquiries.
    Paste the deployed web app URL (ends in /exec) between the quotes. */
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzXW5dTTRzaqSBH6btj6enbh7rBxXp4aX7IEn3Y7kgervt9O070v6dt8tdfIweJrK65kQ/exec';
+const SCRIPT_URL = '__SCRIPT_URL__';
 {
 const form=$('#form'), out=$('#fmsg'), send=$('#fsend'), t0=Date.now();
 const F={name:$('#f-name'),org:$('#f-org'),email:$('#f-email'),phone:$('#f-phone'),msg:$('#f-msg'),web:$('#f-web')};
